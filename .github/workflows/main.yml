@@ -1,0 +1,13 @@
+name: Run Tests
+
+on: 
+  push:
+    branches: [ "ok" ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - run: echo "Running tests..."
+      asdfg
